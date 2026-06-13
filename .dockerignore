@@ -1,0 +1,10 @@
+node_modules
+.next
+.velite
+public/static
+.git
+.claude
+npm-debug.log*
+README.md
+Dockerfile
+.dockerignore
