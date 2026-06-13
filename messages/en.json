@@ -1,0 +1,149 @@
+{
+  "brand": {
+    "name": "Ali Shirazi Sharif",
+    "role": "Sculptor · Researcher of Art & Philosophy"
+  },
+  "nav": {
+    "home": "Home",
+    "artworks": "Artworks",
+    "about": "About",
+    "nft": "NFT",
+    "exhibitions": "Exhibitions",
+    "perspectives": "Perspectives",
+    "discourses": "Discourses",
+    "journal": "Journal",
+    "roadmap": "Roadmap",
+    "special": "Special Projects",
+    "contact": "Contact"
+  },
+  "common": {
+    "enterMyWorld": "Enter My World",
+    "explore": "Explore",
+    "discover": "Discover",
+    "readMore": "Read more",
+    "viewArtwork": "View artwork",
+    "viewAll": "View all",
+    "all": "All",
+    "loading": "Loading…",
+    "view3d": "Explore in 3D",
+    "fullscreen": "Fullscreen",
+    "reset": "Reset",
+    "listen": "Listen",
+    "transcript": "Transcript",
+    "comingSoon": "Coming soon",
+    "scroll": "Scroll to explore",
+    "year": "Year",
+    "materials": "Materials",
+    "dimensions": "Dimensions",
+    "collection": "Collection",
+    "gallery": "Gallery",
+    "venue": "Venue",
+    "city": "City",
+    "date": "Date"
+  },
+  "home": {
+    "manifestoEyebrow": "Manifesto",
+    "manifesto": "Before anything else I consider myself an observer — a temporary consciousness along the boundless timeline of being. A sculpture, to me, is not merely an object; it is an instrument for making visible what is not seen at first glance.",
+    "introEyebrow": "The Artist",
+    "introTitle": "A brief presence — to see, to understand, to share",
+    "introBody": "Rooted in the Middle East yet bound to humankind by a cosmopolitan love, I turn the hidden layers of human events into form, mass and physical presence.",
+    "featuredEyebrow": "Selected Works",
+    "featuredTitle": "The Digital Museum",
+    "exhibitionsEyebrow": "Presence",
+    "exhibitionsTitle": "Exhibitions & Events",
+    "nftEyebrow": "Digital Realm",
+    "nftTitle": "Presence in Digital Worlds",
+    "nftBody": "I see the rise of artificial intelligence and the metaverse not as a threat, but as a new ground for expanding the realm of creation.",
+    "journalEyebrow": "From the Journal",
+    "journalTitle": "Memories & Significant Days",
+    "perspectivesEyebrow": "Thought",
+    "perspectivesTitle": "Perspectives & Writings",
+    "roadmapEyebrow": "Horizon",
+    "roadmapTitle": "The Path Ahead",
+    "galleryEyebrow": "Invitation",
+    "galleryTitle": "Enter My World",
+    "galleryBody": "My personal gallery — a gateway to the studio, the work and what lies ahead.",
+    "specialEyebrow": "Special",
+    "specialTitle": "Special Projects"
+  },
+  "pages": {
+    "artworks": {
+      "title": "Artworks",
+      "intro": "A digital museum of sculpture — each work an attempt to make a hidden question visible.",
+      "filterAll": "All",
+      "searchPlaceholder": "Search artworks…",
+      "empty": "No works found."
+    },
+    "about": {
+      "title": "About",
+      "intro": "The narrative of a path — from observation to form."
+    },
+    "nft": {
+      "title": "NFT Collections",
+      "intro": "A virtual gallery — digital works, framed upon the wall.",
+      "viewOnMarket": "View on marketplace",
+      "mintDate": "Mint date",
+      "price": "Price",
+      "blockchain": "Blockchain"
+    },
+    "exhibitions": {
+      "title": "Exhibitions",
+      "intro": "A documentary archive of presences, events and conversations.",
+      "archiveTitle": "Exhibition Archive"
+    },
+    "perspectives": {
+      "title": "Perspectives",
+      "intro": "Writings and reflections — across the realms of art and philosophy.",
+      "featured": "Featured essay"
+    },
+    "discourses": {
+      "title": "Discourses",
+      "intro": "Podcasts, audio essays and conversations."
+    },
+    "journal": {
+      "title": "Journal",
+      "intro": "Memories, experiences and significant days — page by page.",
+      "openBook": "Turn the page"
+    },
+    "roadmap": {
+      "title": "Roadmap",
+      "intro": "A vision of the artistic path ahead.",
+      "statusDone": "Realised",
+      "statusActive": "In motion",
+      "statusFuture": "Ahead"
+    },
+    "special": {
+      "title": "Special Projects",
+      "intro": "Limited releases, collaborations and curated invitations."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "For conversation, collaboration or acquisition.",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send message",
+      "newsletterTitle": "Newsletter",
+      "newsletterBody": "Be the first to hear of exhibitions and new releases.",
+      "subscribe": "Subscribe",
+      "social": "Social"
+    }
+  },
+  "categories": {
+    "all": "All",
+    "art": "Art",
+    "philosophy": "Philosophy"
+  },
+  "footer": {
+    "tagline": "A brief consciousness, striving to leave a little of the human spirit in the form of a work.",
+    "explore": "Explore",
+    "connect": "Connect",
+    "rights": "All rights reserved."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "switchLang": "Switch language"
+  }
+}
