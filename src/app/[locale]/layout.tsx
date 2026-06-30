@@ -11,6 +11,8 @@ import { site } from "@/lib/site";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ThemeProvider, themeInitScript } from "@/components/layout/ThemeProvider";
+import { ColorVarsProvider } from "@/components/admin/ColorVarsProvider";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -53,7 +55,7 @@ export async function generateMetadata({
 
 export const viewport: Viewport = {
   themeColor: "#0e0e0d",
-  colorScheme: "dark",
+  colorScheme: "dark light",
 };
 
 export default async function LocaleLayout({
@@ -74,6 +76,10 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={dir} suppressHydrationWarning>
       <head>
+        <script
+          // Applies the saved theme before paint to avoid a flash of dark.
+          dangerouslySetInnerHTML={{ __html: themeInitScript }}
+        />
         <link
           rel="preload"
           href="/fonts/Vazirmatn-Regular.woff2"
@@ -93,17 +99,20 @@ export default async function LocaleLayout({
       </head>
       <body className="min-h-screen antialiased">
         <NextIntlClientProvider messages={messages}>
-          <a
-            href="#main"
-            className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-stone focus:px-4 focus:py-2 focus:text-ink"
-          >
-            {tA11y("skip")}
-          </a>
-          <SmoothScroll>
-            <Header />
-            <main id="main">{children}</main>
-            <Footer />
-          </SmoothScroll>
+          <ThemeProvider>
+            <ColorVarsProvider />
+            <a
+              href="#main"
+              className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-stone focus:px-4 focus:py-2 focus:text-ink"
+            >
+              {tA11y("skip")}
+            </a>
+            <SmoothScroll>
+              <Header />
+              <main id="main">{children}</main>
+              <Footer />
+            </SmoothScroll>
+          </ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>
