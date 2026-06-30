@@ -13,8 +13,10 @@ export function ContactForm() {
     const data = new FormData(e.currentTarget);
     const name = String(data.get("name") ?? "");
     const email = String(data.get("email") ?? "");
+    const phone = String(data.get("phone") ?? "");
     const message = String(data.get("message") ?? "");
-    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    const contact = phone ? `${email} · ${phone}` : email;
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${contact})`);
     const subject = encodeURIComponent(`Studio enquiry — ${name}`);
     // No external API; uses the visitor's own mail client.
     window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
@@ -32,6 +34,14 @@ export function ContactForm() {
         type="email"
         required
         placeholder={t("email")}
+        className={field}
+      />
+      <input
+        name="phone"
+        type="tel"
+        inputMode="tel"
+        autoComplete="tel"
+        placeholder={t("phone")}
         className={field}
       />
       <textarea

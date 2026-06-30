@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import type { Locale } from "@/i18n/routing";
 import { getPage } from "@/lib/content";
 import { localizedRole } from "@/lib/site";
-import { Container, Eyebrow } from "@/components/ui/primitives";
+import { Container, Eyebrow, ArtButton } from "@/components/ui/primitives";
 import { Sculpture } from "@/components/ui/Sculpture";
 import { MDXContent } from "@/components/ui/MDXContent";
 import { Reveal } from "@/components/ui/Reveal";
@@ -40,7 +40,7 @@ export default async function AboutPage({
             <Sculpture tone="marble" seed={3} pedestal={false} className="h-full w-full" />
           </div>
         </div>
-        <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_30%_50%,rgba(14,14,13,0.5),rgba(14,14,13,0.95))]" />
+        <div className="veil-portrait absolute inset-0" />
         <Container className="relative z-10">
           <Eyebrow>{t("pages.about.title")}</Eyebrow>
           <h1 className="font-display mt-5 max-w-3xl text-balance text-[clamp(2.4rem,6vw,5rem)] leading-[1.03] text-stone">
@@ -57,6 +57,13 @@ export default async function AboutPage({
         <Reveal>
           <div className="prose-art mx-auto">
             <MDXContent code={page.body} />
+          </div>
+        </Reveal>
+        <Reveal delay={0.1}>
+          <div className="mx-auto mt-14 flex max-w-[42rem] justify-start border-t border-warm/10 pt-10">
+            <ArtButton href="/contact" variant="solid">
+              {t("nav.contact")}
+            </ArtButton>
           </div>
         </Reveal>
       </Container>

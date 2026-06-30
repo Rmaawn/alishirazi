@@ -11,7 +11,7 @@
     "exhibitions": "Exhibitions",
     "perspectives": "Perspectives",
     "discourses": "Discourses",
-    "journal": "Journal",
+    "journal": "Journey",
     "roadmap": "Roadmap",
     "special": "Special Projects",
     "contact": "Contact"
@@ -54,7 +54,7 @@
     "nftEyebrow": "Digital Realm",
     "nftTitle": "Presence in Digital Worlds",
     "nftBody": "I see the rise of artificial intelligence and the metaverse not as a threat, but as a new ground for expanding the realm of creation.",
-    "journalEyebrow": "From the Journal",
+    "journalEyebrow": "From the Journey",
     "journalTitle": "Memories & Significant Days",
     "perspectivesEyebrow": "Thought",
     "perspectivesTitle": "Perspectives & Writings",
@@ -101,7 +101,7 @@
       "intro": "Podcasts, audio essays and conversations."
     },
     "journal": {
-      "title": "Journal",
+      "title": "Journey",
       "intro": "Memories, experiences and significant days — page by page.",
       "openBook": "Turn the page"
     },
@@ -121,6 +121,7 @@
       "intro": "For conversation, collaboration or acquisition.",
       "name": "Name",
       "email": "Email",
+      "phone": "Phone",
       "message": "Message",
       "send": "Send message",
       "newsletterTitle": "Newsletter",
@@ -144,6 +145,8 @@
     "skip": "Skip to content",
     "menu": "Menu",
     "close": "Close",
-    "switchLang": "Switch language"
+    "switchLang": "Switch language",
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode"
   }
 }

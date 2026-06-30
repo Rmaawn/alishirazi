@@ -56,7 +56,7 @@ export function Hero() {
       </motion.div>
 
       {/* vignette */}
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_40%,transparent_40%,rgba(14,14,13,0.85)_100%)]" />
+      <div className="veil-hero pointer-events-none absolute inset-0" />
 
       <div className="container-art relative z-10 w-full">
         <motion.p
@@ -81,7 +81,7 @@ export function Hero() {
           initial={reduce ? false : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, delay: 0.55 }}
-          className="mt-7 max-w-xl text-pretty text-base leading-relaxed text-warm md:text-lg"
+          className="mt-7 max-w-lg text-pretty text-sm leading-relaxed text-warm md:text-base"
         >
           {t("home.manifesto")}
         </motion.p>
