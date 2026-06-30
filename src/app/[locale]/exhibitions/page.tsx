@@ -38,7 +38,7 @@ export default async function ExhibitionsPage({
         <div className="absolute inset-0">
           <Sculpture tone="bronze" seed={2} pedestal={false} className="h-full w-full opacity-50" />
         </div>
-        <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_50%_50%,rgba(14,14,13,0.55),rgba(14,14,13,0.96))]" />
+        <div className="veil-portrait absolute inset-0" />
         <Container className="relative z-10 text-center">
           <Eyebrow className="justify-center">{t("home.galleryEyebrow")}</Eyebrow>
           <h1 className="font-display mx-auto mt-6 max-w-4xl text-balance text-[clamp(2.8rem,7vw,6.5rem)] leading-[1.0] text-stone">

@@ -85,12 +85,27 @@ export default async function ArtworkDetail({
         <ArtLink href="/artworks">{t("viewAll")}</ArtLink>
 
         <div className="mt-10 grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
-          {/* 3D experience — pass modelUrl once a real .glb exists in /public/models */}
+          {/* Primary visual: a real 3D model when present, otherwise the cover
+              image. 3D is optional — most works are image-only. */}
           <div className="lg:sticky lg:top-28 lg:self-start">
-            <Viewer3D tone={toneFor(art.materials)} />
-            <p className="mt-3 text-center text-xs text-warm/70">
-              {t("view3d")}
-            </p>
+            {art.model ? (
+              <>
+                <Viewer3D modelUrl={art.model} tone={toneFor(art.materials)} />
+                <p className="mt-3 text-center text-xs text-warm/70">
+                  {t("view3d")}
+                </p>
+              </>
+            ) : (
+              <SmartImage
+                src={art.cover}
+                alt={art.title}
+                tone={toneFor(art.materials)}
+                seed={1}
+                priority
+                sizes="(max-width: 1024px) 100vw, 55vw"
+                className="aspect-square w-full rounded-2xl"
+              />
+            )}
           </div>
 
           <div>

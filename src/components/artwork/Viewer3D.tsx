@@ -3,6 +3,7 @@
 import {
   Component,
   Suspense,
+  useEffect,
   useRef,
   useState,
   type ReactNode,
@@ -19,6 +20,7 @@ import {
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import { useTranslations } from "next-intl";
 import { Expand, Rotate } from "@/components/ui/icons";
+import { cn } from "@/lib/utils";
 
 /* ---------- Error boundary: GLB → procedural fallback ---------- */
 class ModelBoundary extends Component<
@@ -85,6 +87,24 @@ export function Viewer3D({
   const wrapRef = useRef<HTMLDivElement>(null);
   const controlsRef = useRef<OrbitControlsImpl>(null);
   const [autoRotate, setAutoRotate] = useState(true);
+  const [isFs, setIsFs] = useState(false);
+
+  // Keep React state in sync with the actual fullscreen status and, on every
+  // enter/exit, nudge the R3F canvas to re-measure its container. Without this
+  // the canvas keeps its fullscreen dimensions after exit, shifting the layout.
+  useEffect(() => {
+    const el = wrapRef.current;
+    function onChange() {
+      const active = document.fullscreenElement === el;
+      setIsFs(active);
+      // Let the box settle, then force a resize so the canvas re-fits exactly.
+      requestAnimationFrame(() => {
+        window.dispatchEvent(new Event("resize"));
+      });
+    }
+    document.addEventListener("fullscreenchange", onChange);
+    return () => document.removeEventListener("fullscreenchange", onChange);
+  }, []);
 
   function toggleFullscreen() {
     const el = wrapRef.current;
@@ -96,7 +116,12 @@ export function Viewer3D({
   return (
     <div
       ref={wrapRef}
-      className="relative aspect-square w-full overflow-hidden rounded-2xl border border-warm/15 bg-[#0b0b0a]"
+      className={cn(
+        "relative w-full overflow-hidden border border-warm/15 bg-surface-deep",
+        // In fullscreen, fill the screen squarely; otherwise keep the square
+        // tile. Restoring the exact pre-fullscreen box prevents layout shift.
+        isFs ? "h-screen rounded-none" : "aspect-square rounded-2xl",
+      )}
     >
       <Canvas
         shadows

@@ -152,7 +152,7 @@ export default async function HomePage({
       )}
 
       {/* ---------- NFT preview ---------- */}
-      <section className="relative border-y border-warm/10 bg-[#0b0b0a] py-28 md:py-36">
+      <section className="relative border-y border-warm/10 bg-surface-deep py-28 md:py-36">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
@@ -309,7 +309,7 @@ export default async function HomePage({
       {/* ---------- Gallery promotion: Enter My World ---------- */}
       <section className="relative grain overflow-hidden py-32 md:py-48">
         <div className="absolute inset-0 -z-10 bronze-sheen opacity-[0.12]" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(80%_60%_at_50%_50%,transparent,rgba(14,14,13,0.9))]" />
+        <div className="veil-center absolute inset-0 -z-10" />
         <Container className="text-center">
           <Eyebrow className="justify-center">{t("home.galleryEyebrow")}</Eyebrow>
           <Reveal>

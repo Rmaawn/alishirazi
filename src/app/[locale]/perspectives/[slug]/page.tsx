@@ -9,6 +9,7 @@ import { site, localizedName } from "@/lib/site";
 import { formatDate } from "@/lib/utils";
 import { Container, ArtLink } from "@/components/ui/primitives";
 import { MDXContent } from "@/components/ui/MDXContent";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
@@ -70,6 +71,17 @@ export default async function PerspectiveDetail({
             {p.excerpt}
           </p>
         </header>
+
+        {/* Featured image — the article cover */}
+        <SmartImage
+          src={p.cover}
+          alt={p.title}
+          tone="graphite"
+          seed={3}
+          priority
+          sizes="(max-width: 1024px) 100vw, 64rem"
+          className="mx-auto mt-12 aspect-[16/9] w-full max-w-5xl rounded-3xl"
+        />
 
         <div className="mx-auto mt-16 h-px w-24 bg-bronze/40" />
 
